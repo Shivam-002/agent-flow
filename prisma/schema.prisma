@@ -1,0 +1,147 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum PortLayout {
+  vertical
+  horizontal
+}
+
+model User {
+  id           String        @id @default(uuid())
+  name         String?
+  email        String        @unique
+  passwordHash String
+  createdAt    DateTime      @default(now())
+  workflows    Workflow[]
+  workflowRuns WorkflowRun[]
+}
+
+model Workflow {
+  id          String  @id @default(uuid())
+  name        String
+  description String?
+  createdBy   String
+  isActive    Boolean @default(true)
+  viewport    Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  nodes WorkflowNode[]
+  edges WorkflowEdge[]
+  runs  WorkflowRun[]
+
+  creator User @relation(fields: [createdBy], references: [id], onDelete: Cascade)
+}
+
+model Block {
+  id          String  @id @default(uuid())
+  type        String
+  name        String
+  description String?
+  iconName    String?
+
+  inputSchema  Json?
+  outputSchema Json?
+
+  settings Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  nodes WorkflowNode[]
+  ports BlockPort[]
+}
+
+model BlockPort {
+  id      String @id @default(uuid())
+  blockId String
+
+  name       String
+  direction  String
+  jsonSchema Json?
+  createdAt  DateTime @default(now())
+
+  block Block @relation(fields: [blockId], references: [id], onDelete: Cascade)
+}
+
+model WorkflowNode {
+  id String @id @default(uuid())
+
+  workflowId String
+  blockId    String
+
+  instanceLabel String?
+
+  settings   Json?
+  position   Json?
+  portLayout PortLayout @default(vertical)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  block         Block          @relation(fields: [blockId], references: [id], onDelete: Restrict)
+  workflow      Workflow       @relation(fields: [workflowId], references: [id], onDelete: Cascade)
+  outgoingEdges WorkflowEdge[] @relation("EdgeFromNode")
+  incomingEdges WorkflowEdge[] @relation("EdgeToNode")
+}
+
+model WorkflowEdge {
+  id         String @id @default(uuid())
+  workflowId String
+
+  fromNodeId String
+  toNodeId   String
+
+  fromPort String
+  toPort   String
+
+  label String?
+  type  String? @default("default")
+
+  createdAt DateTime @default(now())
+
+  workflow Workflow     @relation(fields: [workflowId], references: [id], onDelete: Cascade)
+  fromNode WorkflowNode @relation("EdgeFromNode", fields: [fromNodeId], references: [id], onDelete: Cascade)
+  toNode   WorkflowNode @relation("EdgeToNode", fields: [toNodeId], references: [id], onDelete: Cascade)
+}
+
+model WorkflowRun {
+  id         String @id @default(uuid())
+  workflowId String
+
+  snapshot Json
+
+  inputPayload Json
+  status       String
+  startedAt    DateTime  @default(now())
+  completedAt  DateTime?
+  errorMessage String?
+  createdBy    String?
+
+  stepExecutions StepExecution[]
+  creator        User?           @relation(fields: [createdBy], references: [id], onDelete: SetNull)
+  workflow       Workflow        @relation(fields: [workflowId], references: [id], onDelete: Cascade)
+}
+
+model StepExecution {
+  id           String   @id @default(uuid())
+  runId        String
+  nodeId       String
+  sequence     Int
+  inputData    Json
+  outputData   Json
+  status       String
+  llmResponse  Json?
+  startedAt    DateTime @default(now())
+  completedAt  DateTime
+  errorMessage String?
+
+  run WorkflowRun @relation(fields: [runId], references: [id], onDelete: Cascade)
+}

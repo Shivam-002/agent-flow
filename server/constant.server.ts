@@ -1,0 +1,1 @@
+export const SERVER_LOG_FILEPATH = "./logs/server.log";

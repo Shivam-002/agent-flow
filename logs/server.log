@@ -1,0 +1,1578 @@
+INFO 0.87ms GET /api/user 
+INFO 636.98ms GET /api/workflow/run 
+INFO 738.88ms GET /api/workflow 
+INFO 1064.92ms GET /api/workflow/block/all 
+INFO 6.45ms GET /api/user 
+INFO 633.96ms GET /api/workflow/block/all 
+INFO 677.16ms GET /api/workflow/run 
+INFO 732.78ms GET /api/workflow 
+INFO 0.56ms GET /api/user 
+INFO 546.09ms GET /api/workflow/block/all 
+INFO 634.71ms GET /api/workflow 
+INFO 737.85ms GET /api/workflow/run 
+INFO 0.72ms GET /api/user 
+INFO 545.44ms GET /api/workflow 
+INFO 594.90ms GET /api/workflow/block/all 
+INFO 710.79ms GET /api/workflow/run 
+INFO 0.41ms GET /api/user 
+INFO 45.61ms GET /api/workflow/block/all 
+INFO 59.24ms GET /api/workflow 
+INFO 147.32ms GET /api/workflow/run 
+INFO 0.46ms GET /api/user 
+INFO 71.82ms GET /api/workflow/block/all 
+INFO 77.07ms GET /api/workflow 
+INFO 133.87ms GET /api/workflow/run 
+INFO 0.58ms GET /api/user 
+INFO 483.43ms GET /api/workflow 
+INFO 531.59ms GET /api/workflow/block/all 
+INFO 541.13ms GET /api/workflow/run 
+INFO 597.17ms GET /api/workflow 
+INFO 785.35ms GET /api/workflow/run 
+INFO 1.61ms GET /api/user 
+INFO 554.02ms GET /api/workflow 
+INFO 562.14ms GET /api/workflow/block/all 
+INFO 923.03ms GET /api/workflow/run 
+INFO 0.51ms GET /api/user 
+INFO 525.86ms GET /api/workflow 
+INFO 613.06ms GET /api/workflow/run 
+INFO 627.99ms GET /api/workflow/block/all 
+INFO 1668.61ms POST /api/workflow/load/30f6caca-6635-45bc-b5db-2960657edd8c 
+INFO 1084.48ms POST /api/workflow/load/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 1493.67ms POST /api/workflow/30f6caca-6635-45bc-b5db-2960657edd8c 
+INFO 1.43ms GET /api/user 
+INFO 21.42ms GET /api/workflow 
+INFO 34.52ms GET /api/workflow/block/all 
+INFO 152.46ms GET /api/workflow/run 
+INFO 1169.76ms POST /api/workflow/save 
+INFO 0.70ms GET /api/user 
+INFO 565.36ms GET /api/workflow 
+INFO 611.02ms GET /api/workflow/block/all 
+INFO 736.83ms GET /api/workflow/run 
+INFO 182.09ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 181.31ms POST /api/workflow/30f6caca-6635-45bc-b5db-2960657edd8c 
+INFO 182.05ms POST /api/workflow/b50bf0da-f5e7-4861-85ac-3c309473c259 
+INFO 1.24ms GET /api/user 
+INFO 554.92ms GET /api/workflow 
+INFO 753.57ms GET /api/workflow/block/all 
+INFO 818.96ms GET /api/workflow/run 
+INFO 903.28ms POST /api/workflow/save 
+INFO 1126.90ms POST /api/workflow/save 
+INFO 1504.36ms POST /api/workflow/save 
+INFO 1.52ms GET /api/user 
+INFO 53.75ms GET /api/workflow 
+INFO 148.22ms GET /api/workflow/run 
+INFO 626.31ms GET /api/workflow/block/all 
+INFO 182.47ms POST /api/workflow/85cc91ab-e1d5-4c75-928a-85dbad9c39ad 
+INFO 181.55ms POST /api/workflow/b50bf0da-f5e7-4861-85ac-3c309473c259 
+ERROR 0.41ms GET /api/workflow NOT_FOUND
+INFO 350.63ms GET /api/workflow/run 
+INFO 692.98ms GET /api/workflow/recent 
+INFO 1111.29ms GET /api/workflow/recent 
+INFO 1239.66ms GET /api/workflow/run 
+INFO 1191.06ms POST /api/workflow/85cc91ab-e1d5-4c75-928a-85dbad9c39ad 
+INFO 4.22ms GET /api/user 
+INFO 700.70ms GET /api/workflow/block/all 
+INFO 760.57ms GET /api/workflow/recent 
+INFO 997.15ms GET /api/workflow/run 
+INFO 0.55ms GET /api/user 
+INFO 87.64ms GET /api/workflow/recent 
+INFO 101.65ms GET /api/workflow/block/all 
+INFO 140.27ms GET /api/workflow/run 
+INFO 1283.77ms GET /api/workflow/recent 
+INFO 1456.27ms GET /api/workflow/run 
+INFO 0.47ms GET /api/user 
+INFO 556.77ms GET /api/workflow/block/all 
+INFO 587.73ms GET /api/workflow/recent 
+INFO 1002.64ms GET /api/workflow/run 
+INFO 0.89ms GET /api/user 
+INFO 37.54ms GET /api/workflow/recent 
+INFO 77.23ms GET /api/workflow/block/all 
+INFO 114.32ms GET /api/workflow/run 
+INFO 0.62ms GET /api/user 
+INFO 689.76ms GET /api/workflow/block/all 
+INFO 730.00ms GET /api/workflow/run 
+INFO 789.40ms GET /api/workflow/recent 
+ERROR 0.52ms DELETE /api/workflow NOT_FOUND
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 0.08ms DELETE /api/workflow 
+ERROR 0.07ms DELETE /api/workflow 
+INFO 1293.99ms POST /api/workflow/30f6caca-6635-45bc-b5db-2960657edd8c 
+ERROR 0.38ms DELETE /api/workflow NOT_FOUND
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 0.07ms DELETE /api/workflow 
+ERROR 0.09ms DELETE /api/workflow 
+ERROR 0.66ms DELETE /api/workflow NOT_FOUND
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 0.31ms DELETE /api/workflow 
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 0.61ms DELETE /api/workflow NOT_FOUND
+ERROR 0.08ms DELETE /api/workflow 
+ERROR 0.35ms DELETE /api/workflow 
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 1.07ms DELETE /api/workflow NOT_FOUND
+ERROR 0.05ms DELETE /api/workflow 
+ERROR 0.32ms DELETE /api/workflow 
+ERROR 0.06ms DELETE /api/workflow 
+INFO 781.46ms GET /api/workflow/run 
+INFO 932.54ms GET /api/workflow/recent 
+INFO 3.69ms GET /api/user 
+INFO 78.43ms GET /api/workflow/recent 
+INFO 88.93ms GET /api/workflow/block/all 
+INFO 160.03ms GET /api/workflow/run 
+INFO 184.06ms POST /api/workflow/30f6caca-6635-45bc-b5db-2960657edd8c 
+INFO 104.57ms DELETE /api/workflow/85cc91ab-e1d5-4c75-928a-85dbad9c39ad 
+INFO 0.89ms GET /api/user 
+INFO 691.64ms GET /api/workflow/block/all 
+INFO 734.16ms GET /api/workflow/run 
+INFO 987.43ms GET /api/workflow/recent 
+INFO 0.51ms GET /api/user 
+INFO 91.86ms GET /api/workflow/recent 
+INFO 185.75ms GET /api/workflow/block/all 
+INFO 202.16ms GET /api/workflow/run 
+INFO 0.59ms GET /api/user 
+INFO 659.84ms GET /api/workflow/block/all 
+INFO 676.52ms GET /api/workflow/recent 
+INFO 746.29ms GET /api/workflow/run 
+INFO 206.83ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 107.05ms DELETE /api/workflow/b50bf0da-f5e7-4861-85ac-3c309473c259 
+INFO 1.19ms GET /api/user 
+INFO 617.91ms GET /api/workflow/recent 
+INFO 740.62ms GET /api/workflow/run 
+INFO 929.36ms GET /api/workflow/block/all 
+INFO 251.30ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 135.12ms DELETE /api/workflow/30f6caca-6635-45bc-b5db-2960657edd8c 
+INFO 0.74ms GET /api/user 
+INFO 613.82ms GET /api/workflow/recent 
+INFO 715.26ms GET /api/workflow/run 
+INFO 772.94ms GET /api/workflow/block/all 
+INFO 1509.85ms POST /api/workflow/save 
+INFO 93.87ms GET /api/workflow/recent 
+INFO 1365.37ms POST /api/workflow/save 
+INFO 1138.90ms POST /api/workflow/save 
+INFO 651.06ms POST /api/workflow/save 
+INFO 712.86ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 176.26ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 177.12ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 184.69ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 180.43ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+ERROR 3.01ms POST /api/workflow/save {
+  "type": "validation",
+  "on": "body",
+  "property": "edges",
+  "message": "Invalid UUID",
+  "found": {
+    "workflowId": "e0f43302-5144-481c-a70c-2f7416c3b1e5",
+    "name": "Untitled Workflow",
+    "viewport": {
+      "x": 311,
+      "y": 290.5,
+      "zoom": 2
+    },
+    "nodes": [
+      {
+        "blockId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01",
+        "instanceLabel": "Trigger",
+        "position": {
+          "x": 143,
+          "y": 55.25
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      },
+      {
+        "blockId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03",
+        "instanceLabel": "Script",
+        "position": {
+          "x": 320.5,
+          "y": 208.75
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01-1771062673439",
+        "toNodeId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03-1771062674473",
+        "fromPort": "bottom",
+        "toPort": "top",
+        "type": "default"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "fromNodeId"
+      ],
+      "message": "Invalid UUID"
+    },
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "toNodeId"
+      ],
+      "message": "Invalid UUID"
+    }
+  ]
+}
+ERROR 1.02ms POST /api/workflow/save {
+  "type": "validation",
+  "on": "body",
+  "property": "edges",
+  "message": "Invalid UUID",
+  "found": {
+    "workflowId": "e0f43302-5144-481c-a70c-2f7416c3b1e5",
+    "name": "Untitled Workflow",
+    "viewport": {
+      "x": 311,
+      "y": 290.5,
+      "zoom": 2
+    },
+    "nodes": [
+      {
+        "blockId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01",
+        "instanceLabel": "Trigger",
+        "position": {
+          "x": 143,
+          "y": 55.25
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      },
+      {
+        "blockId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03",
+        "instanceLabel": "Script",
+        "position": {
+          "x": 320.5,
+          "y": 208.75
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01-1771062673439",
+        "toNodeId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03-1771062674473",
+        "fromPort": "bottom",
+        "toPort": "top",
+        "type": "default"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "fromNodeId"
+      ],
+      "message": "Invalid UUID"
+    },
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "toNodeId"
+      ],
+      "message": "Invalid UUID"
+    }
+  ]
+}
+ERROR 2.12ms POST /api/workflow/save {
+  "type": "validation",
+  "on": "body",
+  "property": "edges",
+  "message": "Invalid UUID",
+  "found": {
+    "workflowId": "e0f43302-5144-481c-a70c-2f7416c3b1e5",
+    "name": "Untitled Workflow",
+    "viewport": {
+      "x": 311,
+      "y": 290.5,
+      "zoom": 2
+    },
+    "nodes": [
+      {
+        "blockId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01",
+        "instanceLabel": "Trigger",
+        "position": {
+          "x": 143,
+          "y": 55.25
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      },
+      {
+        "blockId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03",
+        "instanceLabel": "Script",
+        "position": {
+          "x": 320.5,
+          "y": 208.75
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01-1771062673439",
+        "toNodeId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03-1771062674473",
+        "fromPort": "bottom",
+        "toPort": "top",
+        "type": "default"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "fromNodeId"
+      ],
+      "message": "Invalid UUID"
+    },
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "toNodeId"
+      ],
+      "message": "Invalid UUID"
+    }
+  ]
+}
+ERROR 0.92ms POST /api/workflow/save {
+  "type": "validation",
+  "on": "body",
+  "property": "edges",
+  "message": "Invalid UUID",
+  "found": {
+    "workflowId": "e0f43302-5144-481c-a70c-2f7416c3b1e5",
+    "name": "Untitled Workflow",
+    "viewport": {
+      "x": 311,
+      "y": 290.5,
+      "zoom": 2
+    },
+    "nodes": [
+      {
+        "blockId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01",
+        "instanceLabel": "Trigger",
+        "position": {
+          "x": 143,
+          "y": 55.25
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      },
+      {
+        "blockId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03",
+        "instanceLabel": "Script",
+        "position": {
+          "x": 320.5,
+          "y": 208.75
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01-1771062673439",
+        "toNodeId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03-1771062674473",
+        "fromPort": "bottom",
+        "toPort": "top",
+        "type": "default"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "fromNodeId"
+      ],
+      "message": "Invalid UUID"
+    },
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "toNodeId"
+      ],
+      "message": "Invalid UUID"
+    }
+  ]
+}
+INFO 0.47ms GET /api/user 
+INFO 553.81ms GET /api/workflow/recent 
+INFO 672.90ms GET /api/workflow/run 
+INFO 680.22ms GET /api/workflow/block/all 
+ERROR 1.26ms POST /api/workflow/save {
+  "type": "validation",
+  "on": "body",
+  "property": "edges",
+  "message": "Invalid UUID",
+  "found": {
+    "workflowId": null,
+    "name": "Untitled Workflow",
+    "viewport": {
+      "x": 175,
+      "y": 290.5,
+      "zoom": 2
+    },
+    "nodes": [
+      {
+        "blockId": "6f9f3b7e-6c2b-4f4a-8e1a-2f6b8c9d1a01",
+        "instanceLabel": "Input Text",
+        "position": {
+          "x": 250,
+          "y": 150
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      },
+      {
+        "blockId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03",
+        "instanceLabel": "Script",
+        "position": {
+          "x": 329.5,
+          "y": 20.25
+        },
+        "portLayout": "vertical",
+        "settings": {}
+      }
+    ],
+    "edges": [
+      {
+        "fromNodeId": "1",
+        "toNodeId": "c3d4e5f6-a7b8-4c9d-8e1f-2a3b4c5d6e03-1771062852507",
+        "fromPort": "bottom",
+        "toPort": "top",
+        "type": "default"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "fromNodeId"
+      ],
+      "message": "Invalid UUID"
+    },
+    {
+      "origin": "string",
+      "code": "invalid_format",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/",
+      "path": [
+        "edges",
+        0,
+        "toNodeId"
+      ],
+      "message": "Invalid UUID"
+    }
+  ]
+}
+INFO 1892.11ms GET /api/workflow/recent 
+INFO 1986.24ms GET /api/workflow/run 
+INFO 1.42ms GET /api/user 
+INFO 975.01ms GET /api/workflow/run 
+INFO 1059.16ms GET /api/workflow/block/all 
+INFO 1264.95ms GET /api/workflow/recent 
+ERROR 1422.21ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 1136.82ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 1145.28ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 1150.72ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+INFO 2.73ms GET /api/user 
+INFO 642.61ms GET /api/workflow/recent 
+INFO 757.14ms GET /api/workflow/run 
+INFO 804.75ms GET /api/workflow/block/all 
+ERROR 1305.69ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 843.15ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 838.55ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+ERROR 860.05ms POST /api/workflow/save 
+Invalid `Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert()` invocation in
+E:\Jobs\agent-flow\.next\dev\server\chunks\[root-of-the-server]__63046fb0._.js:1251:68
+
+  1248             settings: node.settings ?? {}
+  1249         }
+  1250     })));
+→ 1251 await Promise.all(edgesWithIds.map((edge)=>tx.workflowEdge.upsert(
+Foreign key constraint violated on the constraint: `WorkflowEdge_fromNodeId_fkey`
+INFO 1.46ms GET /api/user 
+INFO 829.89ms GET /api/workflow/block/all 
+INFO 842.68ms GET /api/workflow/recent 
+INFO 1057.69ms GET /api/workflow/run 
+INFO 2159.35ms POST /api/workflow/save 
+INFO 129.55ms GET /api/workflow/recent 
+INFO 0.69ms GET /api/user 
+INFO 590.04ms GET /api/workflow/recent 
+INFO 644.32ms GET /api/workflow/block/all 
+INFO 859.29ms GET /api/workflow/run 
+INFO 211.84ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 1857.53ms POST /api/workflow/save 
+INFO 0.47ms GET /api/user 
+INFO 69.86ms GET /api/workflow/recent 
+INFO 685.86ms GET /api/workflow/block/all 
+INFO 727.67ms GET /api/workflow/run 
+INFO 182.09ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 1405.06ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 0.54ms GET /api/user 
+INFO 612.43ms GET /api/workflow/block/all 
+INFO 646.96ms GET /api/workflow/recent 
+INFO 1147.23ms GET /api/workflow/run 
+INFO 0.66ms GET /api/user 
+INFO 72.21ms GET /api/workflow/recent 
+INFO 154.59ms GET /api/workflow/run 
+INFO 0.54ms GET /api/user 
+INFO 78.94ms GET /api/workflow/recent 
+INFO 90.66ms GET /api/workflow/block/all 
+INFO 153.18ms GET /api/workflow/run 
+INFO 216.97ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 215.70ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 216.36ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 220.44ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 213.23ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 219.58ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 214.31ms POST /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 111.85ms DELETE /api/workflow/e0f43302-5144-481c-a70c-2f7416c3b1e5 
+INFO 83.85ms GET /api/workflow/recent 
+INFO 429.63ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 216.21ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 1140.39ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 1055.74ms POST /api/workflow/save 
+INFO 0.60ms GET /api/user 
+INFO 560.34ms GET /api/workflow/block/all 
+INFO 575.68ms GET /api/workflow/recent 
+INFO 722.64ms GET /api/workflow/run 
+INFO 184.34ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 0.73ms GET /api/user 
+INFO 575.95ms GET /api/workflow/recent 
+INFO 694.99ms GET /api/workflow/block/all 
+INFO 932.93ms GET /api/workflow/run 
+INFO 0.46ms GET /api/user 
+INFO 67.96ms GET /api/workflow/recent 
+INFO 89.11ms GET /api/workflow/block/all 
+INFO 179.40ms GET /api/workflow/run 
+INFO 0.46ms GET /api/user 
+INFO 616.26ms GET /api/workflow/recent 
+INFO 648.86ms GET /api/workflow/block/all 
+INFO 181.72ms GET /api/workflow/run 
+INFO 0.48ms GET /api/user 
+INFO 795.59ms GET /api/workflow/block/all 
+INFO 972.09ms GET /api/workflow/recent 
+INFO 0.47ms GET /api/user 
+INFO 6.16ms GET /api/workflow/recent 
+INFO 140.24ms GET /api/workflow/block/all 
+INFO 194.26ms GET /api/workflow/run 
+INFO 0.58ms GET /api/user 
+INFO 108.66ms GET /api/workflow/recent 
+INFO 231.08ms GET /api/workflow/run 
+INFO 650.38ms GET /api/workflow/block/all 
+INFO 0.44ms GET /api/user 
+INFO 11.07ms GET /api/workflow/recent 
+INFO 74.63ms GET /api/workflow/block/all 
+INFO 176.10ms GET /api/workflow/run 
+INFO 1.42ms GET /api/user 
+INFO 678.71ms GET /api/workflow/recent 
+INFO 717.84ms GET /api/workflow/block/all 
+INFO 842.90ms GET /api/workflow/run 
+INFO 0.37ms GET /api/user 
+INFO 698.62ms GET /api/workflow/recent 
+INFO 750.73ms GET /api/workflow/block/all 
+INFO 824.73ms GET /api/workflow/run 
+INFO 0.52ms GET /api/user 
+INFO 58.02ms GET /api/workflow/recent 
+INFO 90.20ms GET /api/workflow/block/all 
+INFO 208.26ms GET /api/workflow/run 
+INFO 0.48ms GET /api/user 
+INFO 561.67ms GET /api/workflow/recent 
+INFO 637.83ms GET /api/workflow/block/all 
+INFO 679.84ms GET /api/workflow/run 
+INFO 0.37ms GET /api/user 
+INFO 34.10ms GET /api/workflow/recent 
+INFO 78.77ms GET /api/workflow/block/all 
+INFO 157.53ms GET /api/workflow/run 
+ERROR 0.37ms POST /api/workflow NOT_FOUND
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.08ms POST /api/workflow 
+ERROR 0.23ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.14ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.09ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.14ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.09ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 10.89ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.05ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+INFO 0.36ms GET /api/user 
+INFO 723.54ms GET /api/workflow/block/all 
+INFO 822.50ms GET /api/workflow/recent 
+INFO 912.88ms GET /api/workflow/run 
+INFO 0.86ms GET /api/user 
+INFO 87.43ms GET /api/workflow/recent 
+INFO 92.63ms GET /api/workflow/block/all 
+INFO 193.05ms GET /api/workflow/run 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.12ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.11ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.24ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 115.69ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 4.84ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 11.20ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 17.24ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 30.21ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 101.43ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.51ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 123.95ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 100.45ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 204.07ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 12.90ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 91.37ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 86.90ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 81.06ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 98.25ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 99.39ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 3.59ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 86.42ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 90.33ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 45.07ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.02ms POST /api/workflow 
+ERROR 13.95ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 58.51ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.14ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 25.82ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 55.71ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 64.39ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 102.42ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 22.37ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 31.70ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 56.32ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 101.36ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 12.44ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 78.73ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 5.17ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 54.74ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 10.36ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 72.94ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 95.97ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 96.99ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 89.14ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 8.71ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.05ms POST /api/workflow 
+ERROR 3.39ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 3.47ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 18.16ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 21.56ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 55.56ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 17.28ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 46.25ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 45.32ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 13.48ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.10ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 28.50ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 62.15ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 14.70ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 1.98ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 1.86ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 45.57ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 5.38ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 17.44ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 88.52ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 91.58ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 12.42ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 11.69ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 31.90ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+INFO 10.80ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 25.84ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.02ms POST /api/workflow 
+INFO 5.28ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 5.49ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 90.58ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 99.63ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 87.51ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 3.84ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 89.15ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 4.57ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 57.09ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 41.50ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 35.49ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 1.32ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 74.96ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 1.61ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 11.78ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+INFO 4.69ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 9.57ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+INFO 50.13ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+INFO 21.56ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 38.75ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 39.76ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 8.96ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 3.66ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 49.11ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 40.87ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 43.60ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+INFO 4.14ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+ERROR 8.49ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+INFO 11.05ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 33.71ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.04ms POST /api/workflow 
+ERROR 5.60ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 42.29ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 1.62ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 42.65ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 35.75ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 39.06ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 3.34ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 56.39ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 2.58ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 9.34ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+ERROR 5.12ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+INFO 15.82ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 28.34ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 0.03ms POST /api/workflow 
+ERROR 5.36ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 11.52ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+INFO 1.72ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 35.99ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 10.12ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 9.85ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.05ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 11.72ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 14.83ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 26.29ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 40.98ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 6.07ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 16.68ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 8.46ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 13.55ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 22.23ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 8.77ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 3.58ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 25.98ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 73.70ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 20.63ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 35.53ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 43.10ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 23.16ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 18.73ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 5.78ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 107.73ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 1.58ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 58.50ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 63.05ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 73.60ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 100.42ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 106.47ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 3.32ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 19.05ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 41.46ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 58.76ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 3.27ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 8.19ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 72.61ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 112.91ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 1.87ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 73.16ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 11.23ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 87.46ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 129.34ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 61.13ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 2.22ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 33.84ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 39.80ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.85ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 38.35ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 79.80ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 110.32ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 115.28ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 112.19ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 109.64ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 109.43ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 94.91ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 109.86ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 102.54ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.53ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 111.59ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 115.83ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.02ms POST /api/workflow 
+ERROR 114.73ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 114.33ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 15.13ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 4.60ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.65ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 2.13ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 1.78ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 4.63ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 21.37ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 33.26ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.51ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 22.38ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 5.08ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.08ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 4.24ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 16.01ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 42.64ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.18ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.38ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 5.31ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 17.29ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 9.40ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 29.98ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.07ms POST /api/workflow 
+ERROR 10.45ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 1.63ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 11.10ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 14.38ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 20.67ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 24.92ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 46.55ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.04ms POST /api/workflow 
+ERROR 55.72ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.02ms POST /api/workflow 
+ERROR 1.07ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 7.94ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 19.99ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 59.80ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 72.33ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 98.28ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.06ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.02ms POST /api/workflow 
+ERROR 0.04ms POST /api/workflow 
+ERROR 0.03ms POST /api/workflow 
+ERROR 2.37ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 1.63ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.13ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 20.76ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 24.94ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 30.92ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 39.79ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 109.40ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 61.76ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 12.21ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 42.88ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 50.31ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.35ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 6.65ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 14.75ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 5.43ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 36.48ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 21.75ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 26.01ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 17.52ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 47.40ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 2.39ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 38.98ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+ERROR 111.78ms POST /api/workflow/[object%20Object] Internal Server Error while getting workflow!
+INFO 0.52ms GET /api/user 
+INFO 86.05ms GET /api/workflow/recent 
+INFO 111.05ms GET /api/workflow/block/all 
+INFO 204.94ms GET /api/workflow/run 
+INFO 229.19ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+INFO 132.12ms DELETE /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf 
+ERROR 115.11ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf Internal Server Error while getting workflow!
+INFO 121.69ms GET /api/workflow/recent 
+ERROR 115.98ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf Internal Server Error while getting workflow!
+ERROR 109.13ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf Internal Server Error while getting workflow!
+ERROR 109.65ms POST /api/workflow/9ca5f188-df6d-468c-ab2c-78cb8cb545cf Internal Server Error while getting workflow!
+INFO 0.42ms GET /api/user 
+INFO 595.18ms GET /api/workflow/recent 
+INFO 21.32ms GET /api/workflow/block/all 
+INFO 43.56ms GET /api/workflow/run 
+INFO 188.83ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+INFO 99.85ms DELETE /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac 
+ERROR 93.11ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac Internal Server Error while getting workflow!
+INFO 99.73ms GET /api/workflow/recent 
+ERROR 90.68ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac Internal Server Error while getting workflow!
+ERROR 89.77ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac Internal Server Error while getting workflow!
+ERROR 92.43ms POST /api/workflow/bc98fda2-0be8-4525-92f2-0110f4ef14ac Internal Server Error while getting workflow!
+INFO 0.46ms GET /api/user 
+INFO 652.64ms GET /api/workflow/block/all 
+INFO 736.21ms GET /api/workflow/run 
+INFO 774.12ms GET /api/workflow/recent 
+INFO 1164.66ms POST /api/workflow/save 
+INFO 106.35ms GET /api/workflow/recent 
+INFO 1388.81ms POST /api/workflow/save 
+INFO 1504.14ms POST /api/workflow/save 
+INFO 0.50ms GET /api/user 
+INFO 619.52ms GET /api/workflow/block/all 
+INFO 770.31ms GET /api/workflow/run 
+INFO 886.78ms GET /api/workflow/recent 
+INFO 183.53ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1955.15ms POST /api/workflow/save 
+INFO 0.62ms GET /api/user 
+INFO 689.76ms GET /api/workflow/recent 
+INFO 759.30ms GET /api/workflow/block/all 
+INFO 963.48ms GET /api/workflow/run 
+INFO 0.44ms GET /api/user 
+INFO 52.08ms GET /api/workflow/block/all 
+INFO 93.79ms GET /api/workflow/recent 
+INFO 168.23ms GET /api/workflow/run 
+INFO 214.80ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1480.40ms POST /api/workflow/save 
+INFO 926.85ms POST /api/workflow/save 
+INFO 0.38ms GET /api/user 
+INFO 593.78ms GET /api/workflow/recent 
+INFO 603.27ms GET /api/workflow/block/all 
+INFO 68.55ms GET /api/workflow/run 
+INFO 170.07ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1609.05ms POST /api/workflow/save 
+INFO 1609.45ms POST /api/workflow/save 
+INFO 0.37ms GET /api/user 
+INFO 646.42ms GET /api/workflow/block/all 
+INFO 727.96ms GET /api/workflow/recent 
+INFO 790.74ms GET /api/workflow/run 
+INFO 205.13ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.57ms GET /api/user 
+INFO 725.34ms GET /api/workflow/block/all 
+INFO 806.20ms GET /api/workflow/run 
+INFO 958.15ms GET /api/workflow/recent 
+INFO 172.86ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.45ms GET /api/user 
+INFO 701.62ms GET /api/workflow/block/all 
+INFO 821.26ms GET /api/workflow/run 
+INFO 866.51ms GET /api/workflow/recent 
+INFO 242.78ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1607.43ms POST /api/workflow/save 
+INFO 0.48ms GET /api/user 
+INFO 40.40ms GET /api/workflow/recent 
+INFO 579.24ms GET /api/workflow/block/all 
+INFO 703.82ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 713.64ms GET /api/workflow/run 
+INFO 0.69ms GET /api/user 
+INFO 573.53ms GET /api/workflow/recent 
+INFO 600.11ms GET /api/workflow/block/all 
+INFO 126.12ms GET /api/workflow/run 
+INFO 170.84ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.35ms GET /api/user 
+INFO 724.45ms GET /api/workflow/recent 
+INFO 197.21ms GET /api/workflow/run 
+INFO 216.74ms GET /api/workflow/block/all 
+INFO 738.54ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.56ms GET /api/user 
+INFO 60.48ms GET /api/workflow/recent 
+INFO 113.02ms GET /api/workflow/block/all 
+INFO 188.20ms GET /api/workflow/run 
+INFO 222.76ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1451.39ms POST /api/workflow/save 
+INFO 0.39ms GET /api/user 
+INFO 94.53ms GET /api/workflow/block/all 
+INFO 99.79ms GET /api/workflow/recent 
+INFO 199.97ms GET /api/workflow/run 
+INFO 198.95ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1594.01ms POST /api/workflow/save 
+INFO 1048.75ms POST /api/workflow/save 
+INFO 2279.76ms POST /api/workflow/save 
+INFO 0.42ms GET /api/user 
+INFO 44.14ms GET /api/workflow/recent 
+INFO 482.81ms GET /api/workflow/block/all 
+INFO 627.21ms GET /api/workflow/run 
+INFO 743.10ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 2.96ms GET /api/user 
+INFO 1146.92ms GET /api/workflow/block/all 
+INFO 1215.67ms GET /api/workflow/run 
+INFO 1641.44ms GET /api/workflow/recent 
+INFO 189.64ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 9.72ms GET /api/user 
+INFO 1291.91ms GET /api/workflow/run 
+INFO 1303.27ms GET /api/workflow/block/all 
+INFO 1432.47ms GET /api/workflow/recent 
+INFO 404.57ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.48ms GET /api/user 
+INFO 838.28ms GET /api/workflow/recent 
+INFO 961.43ms GET /api/workflow/block/all 
+INFO 1085.53ms GET /api/workflow/run 
+INFO 0.53ms GET /api/user 
+INFO 695.43ms GET /api/workflow/block/all 
+INFO 724.57ms GET /api/workflow/run 
+INFO 739.29ms GET /api/workflow/recent 
+INFO 211.15ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.51ms GET /api/user 
+INFO 1214.44ms GET /api/status 
+INFO 5.03ms GET /api/user 
+INFO 1567.82ms GET /api/status 
+INFO 0.83ms GET /api/user 
+INFO 756.59ms GET /api/status 
+INFO 0.73ms GET /api/user 
+INFO 607.14ms GET /api/status 
+INFO 0.82ms GET /api/user 
+INFO 549.04ms GET /api/status 
+INFO 75.27ms GET /api/status 
+INFO 2.58ms GET /api/user 
+INFO 832.35ms GET /api/status 
+INFO 1555.60ms GET /api/status 
+INFO 4332.41ms GET /api/status 
+INFO 8.37ms GET /api/user 
+INFO 617.59ms GET /api/workflow/block/all 
+INFO 645.28ms GET /api/workflow/recent 
+INFO 743.99ms GET /api/workflow/run 
+INFO 184.08ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.61ms GET /api/user 
+INFO 590.08ms GET /api/workflow/recent 
+INFO 653.53ms GET /api/workflow/block/all 
+INFO 707.89ms GET /api/workflow/run 
+INFO 182.43ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.73ms GET /api/user 
+INFO 676.59ms GET /api/workflow/recent 
+INFO 688.20ms GET /api/workflow/block/all 
+INFO 99.72ms GET /api/workflow/run 
+INFO 171.59ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 757.02ms GET /api/workflow/recent 
+INFO 12.77ms GET /api/user 
+INFO 671.47ms GET /api/workflow/recent 
+INFO 692.99ms GET /api/workflow/block/all 
+INFO 166.13ms GET /api/workflow/run 
+INFO 180.75ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.52ms GET /api/user 
+INFO 548.48ms GET /api/workflow/recent 
+INFO 55.02ms GET /api/workflow/run 
+INFO 166.82ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 288.55ms GET /api/workflow/block/all 
+INFO 1211.30ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1.79ms GET /api/user 
+INFO 33.45ms GET /api/workflow/recent 
+INFO 93.88ms GET /api/workflow/run 
+INFO 161.63ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 450.37ms GET /api/workflow/block/all 
+INFO 1174.04ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1.20ms GET /api/user 
+INFO 556.70ms GET /api/workflow/recent 
+INFO 675.97ms GET /api/workflow/block/all 
+INFO 816.67ms GET /api/workflow/run 
+INFO 0.73ms GET /api/user 
+INFO 558.53ms GET /api/workflow/block/all 
+INFO 756.34ms GET /api/workflow/run 
+INFO 767.39ms GET /api/workflow/recent 
+INFO 218.08ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1898.22ms POST /api/workflow/save 
+INFO 0.76ms GET /api/user 
+INFO 73.60ms GET /api/workflow/recent 
+INFO 585.45ms GET /api/workflow/block/all 
+INFO 151.29ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 367.02ms GET /api/workflow/run 
+INFO 2442.34ms POST /api/workflow/save 
+INFO 0.42ms GET /api/user 
+INFO 15.15ms GET /api/workflow/recent 
+INFO 595.21ms GET /api/workflow/block/all 
+INFO 187.43ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 196.98ms GET /api/workflow/run 
+INFO 1023.12ms GET /api/workflow/recent 
+INFO 1184.56ms GET /api/workflow/run 
+INFO 742.29ms GET /api/workflow/run 
+INFO 1.61ms GET /api/user 
+INFO 543.02ms GET /api/workflow/block/all 
+INFO 553.76ms GET /api/workflow/run 
+INFO 617.04ms GET /api/workflow/recent 
+INFO 0.51ms GET /api/user 
+INFO 50.33ms GET /api/workflow/recent 
+INFO 64.05ms GET /api/workflow/block/all 
+INFO 153.42ms GET /api/workflow/run 
+INFO 200.32ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 2234.97ms POST /api/workflow/save 
+INFO 1691.36ms POST /api/workflow/save 
+INFO 1760.28ms POST /api/workflow/save 
+INFO 1696.06ms POST /api/workflow/save 
+INFO 1247.84ms POST /api/workflow/save 
+ERROR 718.90ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 251.76ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 291.68ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 229.59ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+INFO 1792.11ms POST /api/workflow/save 
+ERROR 843.27ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 385.38ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 425.27ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 347.11ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+INFO 1.40ms GET /api/user 
+INFO 429.94ms GET /api/workflow/recent 
+INFO 531.31ms GET /api/workflow/block/all 
+INFO 52.77ms GET /api/workflow/run 
+INFO 165.06ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1456.72ms POST /api/workflow/save 
+ERROR 423.30ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 464.94ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 511.26ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+ERROR 389.38ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 Failed to run workflow
+INFO 1.49ms GET /api/user 
+INFO 476.14ms GET /api/workflow/block/all 
+INFO 510.20ms GET /api/workflow/recent 
+INFO 613.34ms GET /api/workflow/run 
+INFO 4.36ms GET /api/user 
+INFO 121.27ms GET /api/workflow/recent 
+INFO 599.81ms GET /api/workflow/block/all 
+INFO 611.77ms GET /api/workflow/run 
+INFO 213.23ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1291.45ms POST /api/workflow/save 
+INFO 5610.63ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 2679.12ms POST /api/workflow/save 
+INFO 7681.52ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1.15ms GET /api/user 
+INFO 601.45ms GET /api/workflow/recent 
+INFO 720.20ms GET /api/workflow/run 
+INFO 786.21ms GET /api/workflow/block/all 
+INFO 199.56ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 5850.31ms POST /api/workflow/run/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1212.63ms GET /api/workflow/recent 
+INFO 1946.65ms GET /api/workflow/run 
+INFO 1367.03ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.64ms GET /api/user 
+INFO 613.26ms GET /api/workflow/recent 
+INFO 793.36ms GET /api/workflow/block/all 
+INFO 847.03ms GET /api/workflow/run 
+INFO 187.96ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1173.46ms GET /api/workflow/recent 
+INFO 1237.32ms GET /api/workflow/run 
+INFO 0.81ms GET /api/user 
+INFO 553.10ms GET /api/workflow/block/all 
+INFO 617.66ms GET /api/workflow/recent 
+INFO 725.89ms GET /api/workflow/run 
+INFO 167.92ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.52ms GET /api/user 
+INFO 550.96ms GET /api/workflow/recent 
+INFO 583.13ms GET /api/workflow/block/all 
+INFO 662.27ms GET /api/workflow/run 
+INFO 1147.54ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 2.09ms GET /api/user 
+INFO 45.41ms GET /api/workflow/recent 
+INFO 246.48ms GET /api/workflow/run 
+INFO 594.90ms GET /api/workflow/block/all 
+INFO 169.52ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1.17ms GET /api/user 
+INFO 566.64ms GET /api/workflow/block/all 
+INFO 628.58ms GET /api/workflow/recent 
+INFO 728.97ms GET /api/workflow/run 
+INFO 156.83ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 1217.76ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.06ms GET /api/workflow/block/all 
+INFO 0.10ms GET /api/workflow/run 
+INFO 1.18ms GET /api/workflow/recent 
+INFO 0.07ms GET /api/user 
+INFO 0.09ms GET /api/workflow/recent 
+INFO 0.10ms GET /api/workflow/run 
+INFO 0.08ms GET /api/user 
+INFO 0.09ms GET /api/workflow/block/all 
+INFO 766.53ms POST /api/auth/login 
+INFO 0.53ms GET /api/user 
+INFO 0.35ms GET /api/user 
+INFO 61.99ms GET /api/workflow/recent 
+INFO 629.92ms GET /api/workflow/block/all 
+INFO 671.53ms GET /api/workflow/run 
+INFO 164.20ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.52ms GET /api/user 
+INFO 575.28ms GET /api/workflow/block/all 
+INFO 603.51ms GET /api/workflow/recent 
+INFO 125.40ms GET /api/workflow/run 
+INFO 185.48ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
+INFO 0.18ms GET /api/user 
+INFO 0.09ms GET /api/user 
+INFO 0.38ms GET /api/user 
+INFO 0.12ms GET /api/user 
+INFO 0.45ms GET /api/user 
+INFO 560.29ms GET /api/workflow/recent 
+INFO 673.32ms GET /api/workflow/block/all 
+INFO 778.18ms GET /api/workflow/run 
+INFO 0.16ms GET /api/user 
+INFO 0.15ms GET /api/user 
+INFO 0.22ms GET /api/user 
+INFO 0.14ms GET /api/user 
+INFO 0.24ms GET /api/user 
+ERROR 506.89ms POST /api/auth/login Email is not registered, Please signup first!
+ERROR 564.47ms POST /api/auth/login Email is not registered, Please signup first!
+INFO 790.22ms POST /api/auth/signup 
+INFO 1.34ms GET /api/user 
+INFO 0.55ms GET /api/user 
+INFO 59.53ms GET /api/workflow/recent 
+INFO 631.53ms GET /api/workflow/run 
+INFO 702.46ms GET /api/workflow/block/all 
+INFO 1442.73ms POST /api/workflow/save 
+INFO 93.55ms GET /api/workflow/recent 
+INFO 2741.30ms POST /api/workflow/run/97653789-f8e2-4a3b-a27a-5d1d9704369f 
+INFO 0.40ms GET /api/user 
+INFO 538.64ms GET /api/workflow/block/all 
+INFO 625.36ms GET /api/workflow/run 
+INFO 723.13ms GET /api/workflow/recent 
+INFO 149.76ms POST /api/workflow/97653789-f8e2-4a3b-a27a-5d1d9704369f 
+INFO 0.89ms GET /api/user 
+INFO 0.44ms GET /api/user 
+INFO 409.83ms GET /api/workflow/recent 
+INFO 527.50ms GET /api/workflow/block/all 
+INFO 597.28ms GET /api/workflow/recent 
+INFO 666.83ms GET /api/workflow/block/all 
+INFO 751.62ms GET /api/workflow/run 
+INFO 11.56ms GET /api/workflow/run 
+INFO 164.08ms POST /api/workflow/97653789-f8e2-4a3b-a27a-5d1d9704369f 
+INFO 238.93ms POST /api/workflow/b22c871a-49d6-4298-ab1a-14403dd92464 
