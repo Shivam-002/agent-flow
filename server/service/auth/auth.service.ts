@@ -1,12 +1,12 @@
-import { Prisma } from "@/lib/generated/prisma/client";
 import { ERROR_CODE } from "@/lib/error-code";
+import { Prisma } from "@/lib/generated/prisma/client";
+import { LoginReqSchema, SignupReqSchema } from "@/lib/schema/auth.schema";
 import {
   APIException,
   AuthenticationException,
   BadRequestException,
   InternalServerException,
 } from "@/server/exceptions";
-import { LoginReqSchema, SignupReqSchema } from "@/lib/schema/auth.schema";
 import {
   hashPassword,
   verifyPassword,
@@ -39,6 +39,8 @@ export const signup = async ({ db, body }: SignupContext) => {
       token,
     };
   } catch (error: any) {
+    console.error("Eror while signing up : ", error);
+
     if (error instanceof Prisma.PrismaClientKnownRequestError) {
       // Unique constraint failed
       if (error.code === "P2002") {
@@ -99,7 +101,7 @@ const login = async ({ db, body }: LoginContext) => {
     const token = jwtService.signToken({
       id: user.id,
       email: user.email,
-  });
+    });
 
     return {
       id: user.id,
@@ -107,6 +109,8 @@ const login = async ({ db, body }: LoginContext) => {
       token,
     };
   } catch (error: any) {
+    console.error("Eror while logging in : ", error);
+
     if (error instanceof APIException) throw error;
 
     throw new InternalServerException(
