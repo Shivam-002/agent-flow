@@ -14,8 +14,10 @@ import { userRoutes } from "./route/user.route";
 import { workflowRoutes } from "./route/workflow.route";
 import { blockService } from "./service/workflow/block.workflow.service";
 import { statusRoutes } from "./route/status.route";
+import { cookie } from "@elysiajs/cookie";
 
 export const app = new Elysia({ prefix: "/api" })
+  .use(cookie())
   .use(
     logixlysia({
       config: {
