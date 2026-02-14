@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Agent Flow
 
-## Getting Started
+Agent Flow is a full-stack workflow builder that allows users to create, connect, and execute LLM-powered workflows visually.
 
-First, run the development server:
+Live Application:  
+https://agent-flow.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What This Project Does
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Agent Flow lets users:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Authenticate securely
+- Create workflows using nodes and edges
+- Execute workflows powered by LLMs
+- Manage workflow runs and execution data
 
-## Learn More
+It includes a complete frontend, backend, and database system.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Home Page
 
-## Deploy on Vercel
+The home page provides clear steps for:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Creating workflows
+- Connecting nodes
+- Running workflows
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+It acts as a simple guide for new users.
+
+---
+
+### Status Page
+
+Visit:
+
+`/status`
+
+This page shows real-time health of:
+
+- Backend
+- Database
+- LLM connection
+
+This ensures system reliability and observability.
+
+---
+
+## Backend and System Architecture
+
+I built the complete backend and system including:
+
+- Authentication system
+- Workflow APIs
+- Nodes, edges, and blocks APIs
+- Workflow execution system
+- Database schema and design
+- Full frontend UI integration
+
+The system is fully type-safe and uses strict validation.
+
+---
+
+## Validation and Error Handling
+
+Implemented:
+
+- Strict Zod validation on client and server
+- Global error handling
+- Proper handling of empty and invalid inputs
+- Safe and structured API responses
+
+---
+
+## What Is Not Completed Yet
+
+### 1. LLM Execution Steps Visualization
+
+The backend already provides execution step data.
+
+Remaining work:
+
+Displaying these steps visually in the frontend with proper UI/UX and state management.
+
+---
+
+### 2. Background Job System
+
+Currently, workflow execution runs via API.
+
+Planned improvement:
+
+- Background job processing
+- Queue-based execution
+- Better scalability
+
+---
+
+## Tech Highlights
+
+- Full-stack implementation
+- Complete workflow engine
+- Authentication
+- Type-safe APIs
+- Strong database design
+- LLM integration
+- Status monitoring
